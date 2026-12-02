@@ -2,7 +2,7 @@
 
 ###
 
-<img width="100%" src="https://github.com/user-attachments/assets/befc254d-2682-47a1-90be-7684138f3b57" />
+<img width="100%" alt="typescript" src="https://github.com/user-attachments/assets/df9f116f-f970-4eaf-8270-ce7948abfd95" />
 
 <p align="center">hello! my name is Danil. i love coding and build useful things</p>
 
