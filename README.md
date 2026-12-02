@@ -9,11 +9,6 @@
 ###
 
 <p align="center">
-  <img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=itzme1on&theme=nord&no-frame=true&no-bg=true&margin-w=4&rank=-C&column=6" />
-</p>
-
-
-<p align="center">
   <img src="https://komarev.com/ghpvc/?username=itzme1on&color=9963B3" />
   <a href="https://wakatime.com/@itzme1on">
     <img src="https://wakatime.com/badge/user/8a144a29-83ed-462d-ab5b-de0f70cd420b.svg?style=flat" />
